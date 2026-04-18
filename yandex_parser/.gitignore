@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+
+# Environment
+.env
+.env.local
+
+# Project specific
+intercepted.json
+test_out.txt
+*.log
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+playwright/.local-browsers/
